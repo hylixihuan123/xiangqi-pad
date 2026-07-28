@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 默认禁止明文流量 -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- 允许云库和支付服务明文HTTP -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">chessdb.cn</domain>
+        <domain includeSubdomains="true">your-server.com</domain>
+        <domain includeSubdomains="true">your-crash-server</domain>
+    </domain-config>
+</network-security-config>

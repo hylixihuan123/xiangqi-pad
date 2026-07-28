@@ -1,0 +1,76 @@
+# Android build
+build/
+app/build/
+core/build/
+data/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+build_log.txt
+
+# Python cache
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Temp/test files
+*.db
+test.obk
+test_branch.pgn
+screenshots/
+tflite_convert/
+*.pdf
+
+# Gradle wrapper (keep gradlew but not cache)
+.gradle/
+
+# Native build
+engine/*/obj/
+engine/*/libs/
+*.o
+*.so
+*.a
+
+# Project specific
+*.keystore
+*.jks
+xiangqi.keystore
+local.properties
+server_config.properties
+.kotlin/
+.reasonix/
+.vscode/
+tmp/
+pengfei_extracted/
+opencv-mobile-ref/
+*.ab
+*.tar
+*.zip
+*.png
+*.xml
+*.log
+*.txt
+!README.md
+!CONTRIBUTING.md
+!LICENSE
+!CLAUDE.md
+!docs/*.md
+app/.cxx/
+app/src/main/jni/
+app/src/main/jniLibs/

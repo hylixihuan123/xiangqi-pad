@@ -1,0 +1,20 @@
+# 服务器配置
+# 将此文件复制为 local.properties 并填入实际值
+
+# 崩溃报告服务器
+CRASH_SERVER_URL=http://your-crash-server:8011/crash
+
+# 棋谱分享服务器
+SCHEME_SERVER_URL=https://your-scheme-server:8005
+
+# 版本检查服务器
+VERSION_SERVER_URL=https://your-version-server:8005/api/version
+
+# 用户管理服务器
+USER_SERVER_URL=https://your-user-server:8005
+
+# 引擎下载链接
+ENGINE_DOWNLOAD_URL=https://your-engine-download-link
+
+# 棋谱导入链接
+PGN_IMPORT_URL=https://your-pgn-import-link
